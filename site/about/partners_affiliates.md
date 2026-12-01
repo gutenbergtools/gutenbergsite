@@ -16,7 +16,6 @@ Contents
 <ol class="inner_1">
 <li><a href="#project-gutenberg-of-australia">Project Gutenberg of Australia</a></li>
 <li><a href="#projekt-gutenberg-de">Projekt Gutenberg DE</a></li>
-<li><a href="#project-gutenberg-self-publishing-portal">Project Gutenberg Self Publishing Portal</a></li>
 <li><a href="#projekt-runeberg">Projekt Runeberg</a></li>
 <li><a href="#readingrooms">ReadingRoo.ms</a></li>
 </ol>
