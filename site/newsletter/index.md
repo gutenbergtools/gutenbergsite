@@ -5,6 +5,10 @@ title: November Newsletter | Project Gutenberg
 permalink: /newsletter/index.html
 ---
 
+# Coming Soon
+
+We'll have a full report about our 2 week "vacation" in the [December Newsletter](#december_newsletter), along with ways you can help us come back strong.
+
 # – Project Gutenberg News – November 2026 –
 
 —*Enjoy these eBooks. Share them. Celebrate them*.—

@@ -9,7 +9,7 @@ permalink: /
 <section class="pgx-hero">
   <h1 id="slogan">Project Gutenberg is a library of <!--{% include ebook_count %}--> free eBooks</h1>
 
-  <p id="sub-slogan">The Project Gutenberg team is currently rebuilding its database after an incident. While we do this work, we are using a database copy that doesn't have our most recent books.</p>
+  <p id="sub-slogan"><strong>WE'RE BAAAACK!!!!</strong> Thank you everyone for your patience; the delay in turning the site back on has been very frustrating four us. We'll have details in our next <a href="/newsletter/">Newsletter</a>.</p>
 </section>
 
 <!-- Latest Books 
@@ -92,7 +92,7 @@ permalink: /
     </ul>
   </div>
 
-  <div class="info-box">
+  <div class="info-box" id="newsletter">
     <h2> Monthly Newsletter </h2>
     <ul>
       <li>View <a href="/newsletter/">this month's newsletter</a>.</li>
