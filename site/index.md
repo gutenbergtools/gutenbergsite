@@ -9,7 +9,7 @@ permalink: /
 <section class="pgx-hero">
   <h1 id="slogan">Project Gutenberg is a library of <!--{% include ebook_count %}--> free eBooks</h1>
 
-  <p id="sub-slogan">The Project Gutenberg team is currently rebuilding its database after an incident. While we do this work, we are using a database copy that doesn't have our most recent books.</p>
+  <p id="sub-slogan"><strong>WE'RE BAAAACK!!!!</strong> Thank you everyone for your patience; the delay in turning the site back on has been very frustrating for us. We'll have details in our next <a href="/newsletter/">Newsletter</a>.</p>
 </section>
 
 <!-- Latest Books 
@@ -87,12 +87,11 @@ permalink: /
       <li><a href="/policy/linking.html">Linking to Project Gutenberg</a> and <a href="/policy/robot_access.html">roboting or crawling</a> the site.</li>
       <li><a href="/about/partners_affiliates.html">Partners and affiliates</a>.</li>
       <li><a href="/policy/permission.html">Permissions, copyright, licensing, and trademark information</a>.</li>
-      <li><a href="https://self.gutenberg.org">Self-published eBooks</a> at the World Library Foundation.</li>
       <li>What does <a href="/about/background/free_ebook.html">free eBook</a> (No Cost or Freedom?) mean?</li>
     </ul>
   </div>
 
-  <div class="info-box">
+  <div class="info-box" id="newsletter">
     <h2> Monthly Newsletter </h2>
     <ul>
       <li>View <a href="/newsletter/">this month's newsletter</a>.</li>
