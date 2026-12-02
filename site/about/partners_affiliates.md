@@ -51,7 +51,7 @@ Project Gutenberg of Australia also provides a list all of the Project Gutenberg
 [Project Runeberg](https://runeberg.org). Nordic literature. Historically, this was the first site to ask Michael Hart to use a name similar to Project Gutenberg for a sister project.
 
 ### ReadingRoo.ms
-[ReadingRoo.ms](https://readingroo.ms) emphasizes textual items for unlimited redistribution. This is the home of the [Project Gutenberg PrePrints](https://preprints.readingroo.ms) items not-quite-ready for the main Project Gutenberg collection, available for reading.
+This is the home of the [Project Gutenberg PrePrints](https://preprints.readingroo.ms) items not-quite-ready for the main Project Gutenberg collection, available for reading.
 
 ## Affiliates
 
