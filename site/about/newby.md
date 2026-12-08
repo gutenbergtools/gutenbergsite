@@ -26,5 +26,7 @@ In his leisure time, Newby participated in endurance races on foot and dog sled.
 
 His personal homepage remains [at petascale.org](https://petascale.org). Read the obituary in [The Globe and Mail](https://www.theglobeandmail.com/canada/article-greg-newby-project-gutenberg-ceo-literature-public-domain-hacker/)
 
+Here's a lovely article by a former student of Greg's: [A joyful Prophet of Freedom](https://infophilia.substack.com/p/a-joyful-prophet-of-freedom).
+
 _Text and photo on his page are licensed under a Creative Commons Attribution (CC BY) 4.0 International license._
 
