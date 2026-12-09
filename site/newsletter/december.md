@@ -16,7 +16,7 @@ Contents
   * Help Project Gutenberg Survive\!  
   * Status  
 * Project Gutenberg’s book number \#80,000
-* New Releases at Gutenberg.org \- November 2026 
+* New Releases at Gutenberg.org – November 2026 
 * A selection of last month’s notable and interesting titles:  
 * Links  
 * Social Media  
@@ -126,7 +126,7 @@ The month’s eBooks are listed here (the list was getting too long for the news
 * Mastodon: [https\://mastodon.social/@gutenberg\_org](https://mastodon.social/@gutenberg_org)    
 * New eBooks: [https\://mastodon.social/@gutenberg\_new](https://mastodon.social/@gutenberg_new)
 
-* Bluesky: [https\://bsky.app/profile/www.gutenberg.org](https://bsky.app/profile/www.gutenberg.org)\>    
+* Bluesky: [https\://bsky.app/profile/www.gutenberg.org](https://bsky.app/profile/www.gutenberg.org)    
 * New eBooks: [https\://bsky.app/profile/new.gutenberg.org](https://bsky.app/profile/new.gutenberg.org)  
     
 * Reddit: [https\://reddit.com/r/projectgutenberg](https://reddit.com/r/projectgutenberg)  

@@ -1,143 +1,122 @@
 ---
 layout: default
-
-title: November Newsletter | Project Gutenberg
-permalink: /newsletter/index.html
+title: December Newsletter | Project Gutenberg
+permalink: /newsletter/december.html
 ---
 
-# Coming Soon
-
-We'll have a full report about our 2 week "vacation" in the [December Newsletter](#december_newsletter), along with ways you can help us come back strong.
-
-# – Project Gutenberg News – November 2026 –
+# – Project Gutenberg News – December 2026 –
 
 —*Enjoy these eBooks. Share them. Celebrate them*.—
 
 Contents
 
-* We have stickers\!  
-* We have errata.  
-* Nobel Prize in Literature, a timeline  
-* The eReading Rainbow   
-* A Fan Letter  
-* New Releases at Gutenberg.org — October 2026  
-* A selection of this month’s notable and interesting titles  
-* Links
+* We’re UP\!  
+  * What Happened  
+  * Free eBooks and Money  
+  * Help Project Gutenberg Survive\!  
+  * Status  
+* Project Gutenberg’s book number \#80,000
+* New Releases at Gutenberg.org – November 2026 
+* A selection of last month’s notable and interesting titles:  
+* Links  
+* Social Media  
+* Newsletter Subscription
 
-## We have stickers\!
+_Note: The website was down for 19 days. To celebrate being back up (and other holidays) we'll have a bonus edition later this month._
 
-It’s time to start thinking about year end donations to charities. To help you in your thought process, we’re giving away free Project Gutenberg Logo stickers\! You can put one on your ebook reading device, your laptop, maybe even use one as a bumper sticker. We’ll even send you a second sticker to give to a friend. All you need to do is send us a self-addressed stamped envelope. Adding a check is optional, but appreciated, of course. If you’ve donated more than \$100 in 2026, (and we have your mailing address) you’ll get one in the mail in January with our tax-year donation acknowledgement. If your address is outside the US, we’ll figure something out, but send us the self-addressed envelope anyway.
+## We’re UP\!
 
-Our mailing address is:  
-	Project Gutenberg Literary Archive Foundation  
-	41 Watchung Plaza, PMB\#516  
-	Montclair NJ 07042
+Report from Eric Hellman, Executive Director
 
-## We have errata.
+### What Happened
 
-Do you know the difference between a “hand gallop” and a “hard gallop”? (Answer below.)
+Over 15 years ago, a Project Gutenberg developer wrote a PHP web service to allow submitters of ebooks to upload HTML files and have a Python program called Epubmaker convert them to EPUBs. We can’t know if it did this in the context of a correctly configured webserver. At some point it became “Online Ebookmaker”, moved to newer servers, and was sporadically improved. The bottom line is that for many years this program has had a bonehead weakness: it allowed untrusted users to upload content into an unsecured area of the web server that we run ourselves.
 
-Believe it or not, there are *occasionally* mistakes in our ebooks. But when you have 80,000 titles on offer, even if they’ve been proof-read multiple times, an error rate of 1% is still 800 problems. That’s why we have a special email address for errata submissions, [errata2026@pglaf.org](mailto:errata2026@pglaf.org) and an issue tracking system to handle the errata reports that folks like you send in. The result of this is an overworked volunteer errata team. 
+Long story short, the weakness was discovered by a malicious entity, and a PHP file search program was uploaded to the server on November 14th. Soon, the attacker had found unsecured credentials belonging to our late CEO. At this point it should be mentioned that our main [gutenberg.org](http://www.gutenberg.org) site is hosted by iBiblio, a wonderful service that’s part of the University of North Carolina, while the hacked server was one we run ourselves in San Diego. 
 
-If you’re somebody who spots things that are “wrong on the internet” and want to do something about it, please consider volunteering to join our errata team (you can use the errata mail \- it gets answered by the errata team.) But it’s not always an easy job. You might think  “hand gallop” is a misspelling, typo, or “scanno” for the term “hard gallop”, and should be reported to the errata team, but it’s not\! It’s a 3-beat canter, while the hard gallop is a 4-beat canter, much faster\! (and definitely not a “3-beat cant**o**r” which is *probably* not a thing.)
+Starting at 6AM ET on Sunday, November 15, the hacker used the stolen credentials to log into our catalog editing tool and add links to a porn site to the landing pages of 590 of our most popular books. These were noticed and reported by a volunteer staffer a little after 9AM ET November 15\. The PG technical staff was on the case, and by noon we had turned the site off. But because we don’t have “root” access to the iBiblio servers, we were unable to  invalidate our late CEO’s credentials there until one of our iBiblio partners did a Sunday evening check in.
 
-Project Gutenberg wants its books to be faithful to an original printed edition. We don’t usually modernize spellings or language; there are other websites that do that. This makes it a bit more work to deal with errata reports, but preservation is part of our mission. 
+When an intruder has access to a machine, you can’t just clean up the mess, you have to start from a known state. All our production tools on the server in San Diego that was hacked will need to be rebuilt; this will take some time. The source files for our books in North Carolina were untouched and multiply backed up. The HTML files that make up the website that you see at [gutenberg.org](http://www.gutenberg.org) were regenerated from our repositories. We were ready to restart the server with a backup of our database two weeks ago. So why did it take so long?
 
-* Duty Calls: [https\://xkcd.com/386/](https://xkcd.com/386/)  
-* Gallop and Hand Gallop: [https\://www\.horseillustrated.com/english-horse-training-hand-gallop-gait/](https://www.horseillustrated.com/english-horse-training-hand-gallop-gait/)
+### Free eBooks and Money
 
-## Nobel Prize in Literature, a timeline
+Among its longtime peers – Internet Archive, Wikipedia, ArXiv – Project Gutenberg is a relative pauper. There’s not a lot of money in Free eBooks. We depend heavily on support from our readers. Our *total* expense budget for the 2026-2027 fiscal year is \$209,000. Archive of Our Own (AO3), which is similar to Project Gutenberg in many ways, spends almost 5 times that in a year\!
 
-What percentage of women have won the Nobel Prize in Literature? Only about 15.4%\! But there is hope that the prize winner gender distribution will someday better match that of readers. The 2026 Nobel Prize in Literature is being awarded to the Canadian author Anne Carson.  
+Project Gutenberg could not function without its volunteers and the crucial hosting support from iBiblio, a wonderful service whose home is the University of North Carolina. PG’s fiscal efficiency has been a great strength and a source of its longevity. But its collection and popularity have outgrown the capacity of an all-volunteer staff. We currently deliver an average of 4 million eBook files *every day*, about ten times the volume just 2 years ago\!
 
-Swedish author Selma Lagerlöf was the first woman to win the Nobel Prize in Literature, receiving it in 1909\. Other early female laureates include Italian author Grazia Deledda (1926) and Norwegian writer Sigrid Undset (1928). After another lengthy gap of 10 years, American author Pearl S. Buck was awarded in 1938\. Gabriela Mistral became the first Latin American writer honored in 1945\. Nelly Sachs shared the prize with Shmuel Yosef Agnon in 1966\. Subsequent female laureates include Nadine Gordimer (1991), Toni Morrison (1993), Wisława Szymborska (1996), Elfriede Jelinek (2004), Doris Lessing (2007), Herta Müller (2009), Alice Munro (2013), Svetlana Alexievich (2015), Olga Tokarczuk (2018), Louise Glück (2020), Annie Ernaux (2022), and Han Kang (2024). We hope the gap will narrow and that women will be recognized in other fields as well.
+Compare this to the commercial eBook world. WordsRated, a publishing industry analyst, has estimated that in 2021, 191 million eBooks were sold. Project Gutenberg’s current download rate is about 1.5 billion per year. This doesn’t count books that are delivered by our mirrors, or by the countless number of sites that redistribute our books. It *does* count the books that get scraped by AI bots.
 
-* Facts on the Nobel Prize in Literature: [https\://www\.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-literature/](https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-literature/)  
-* “Nobel Prizes in Literature” at PG:   
-  [https\://www\.gutenberg.org/ebooks/bookshelf/705](https://www.gutenberg.org/ebooks/bookshelf/705)  
-* Books by Grazia Deledda at PG:   
-  [https\://www\.gutenberg.org/ebooks/author/33472](https://www.gutenberg.org/ebooks/author/33472)  
-* Books by Sigrid Undset at PG:   
-  [https\://www\.gutenberg.org/ebooks/author/35742](https://www.gutenberg.org/ebooks/author/35742)  
-* Books by Pearl S. Buck at PG:   
-  [https\://www\.gutenberg.org/ebooks/author/54836](https://www.gutenberg.org/ebooks/author/54836)
+AI has been a major source of stress for us. We estimate that 90% of our traffic is from stupid AI scraping bots. (They would not be a problem if they used our one-click tarball of our entire text collection\!) Dealing with the flood of traffic has consumed much of our development bandwidth and distracted us from the job of securing our very obscure backend services. You’re probably aware of how AI’s are discovering vulnerabilities in widely used tools, but they’ve also made it easy for unskilled hackers to find easy but obscure targets for their felonies – that’s what led to our November shutdown.
 
-## The eReading Rainbow 
+To put the site and its supporting services back in action has been a full-time effort for our team. Leading the effort is Casey Peel, who, as a 20-year volunteer, upgraded much of the code and infrastructure at Distributed Proofreaders, the organization that produces more than half of our new books. Earlier this year he decided to quit his day job to do consulting, and we were fortunate to be his first consulting client. Robert Tonsing, a long-time key volunteer, stepped up to work part-time as part of the development team. Zach Rosario, who joined us as an intern after graduation, has stayed as a full-time employee to help with the rebuild. 
 
-For decades Reading Rainbow transformed US public television into a gateway for young readers. The series bridged television and the printed page. It instilled a love of literature in generations of children. Host LeVar Burton's empathetic delivery and his signature sign-off, “…you don't have to take my word for it\!", invited kids to explore books. Burton explores that impact in his memoir, "Take My Word for It", recently released. 
+This effort was not something we budgeted for. In November we spent \$23,000, mostly to pay this team. Compare that to our budget of \$17,000/month or our donation income of \$12,400 in November (40% more than 2025\!). Our fiscal year cash deficit for the five months ended Nov 10 was about $32,000. December and January are typically our biggest donation months, and we hope that will again be so. Luckily we have some reserves, thanks to a bequest we received in January.
 
-While the show focused on contemporary titles, thousands of classic texts sit in the public domain, and we think they could have been included in the TV series. Dozens of children's books hosted on Project Gutenberg deserved the Reading Rainbow treatment.
+Words Rated: [wordsrated.com/ebooks-sales-statistics/](https://wordsrated.com/ebooks-sales-statistics/)
 
-* The Wonderful Wizard of Oz by L. Frank Baum    
-  [https\://www\.gutenberg.org/ebooks/43936](https://www.gutenberg.org/ebooks/43936)  
-* The Wind in the Willows by Kenneth Grahame [https\://www\.gutenberg.org/ebooks/289](https://www.gutenberg.org/ebooks/289)  
-* The Secret Garden by Frances Hodgson Burnett  
-  [https\://www\.gutenberg.org/ebooks/17396](https://www.gutenberg.org/ebooks/17396)
+Legacy Donations: [gutenberg.org/legacy.html](https://www.gutenberg.org/donate/legacy.html)
 
-   
-Each work offers rich worlds and unexpected characters. They are world-class examples of storytelling and exploration.
+### Help Project Gutenberg Survive\!
 
-The core mission of Reading Rainbow continues with each of us: connecting kids with literature. Adults must share books with children. Reading together builds imagination, empathy and curiosity. Download a book today and read it alongside a young person\!
+If you’ve read this far, you’re probably already a donor or thinking about becoming one. But there’s something more you can do. Help us thank the people we depend on.
 
-## A Fan Letter
+I promised above to tell you why the outage lasted 19 days. I mentioned that we depend crucially on the support of iBiblio, and the team there understands deeply how important Project Gutenberg is. iBiblio, in turn depends on IT staff at UNC, including the UNC Information Security Office (ISO) team. It took much longer than we expected for that team to review our cleanup and security plan. Guess what? We are currently living through a “vuln-pocalype” resulting in various ways from advances in AI. You’ve probably heard about Air Traffic Control shutdowns. European freezers getting hacked. Even banks and spy agencies getting hacked. You may even have heard of AO3 suffering a lengthy outage. Sites all over the world are dealing with intrusions of all types. Apparently this was the case at UNC, leading to the backlog at UNC and our delay in getting approved to turn back on. We will certainly need their help in the future. Have you heard of post-quantum encryption?
 
-    Dear Project Gutenberg team and volunteers,
-    
-    Please accept my heartfelt thanks. For more than fifty years, you have  
-    been quietly doing something wonderful: bringing tens of thousands of  
-    the world's greatest books to anyone who wants to read them,  
-    completely free.
-    
-    I think often of the thousands of volunteers who scan, type, and  
-    proofread page after page so that a reader anywhere in the world can  
-    open a classic with a single click. That is love for literature in its  
-    purest form.
-    
-    Thank you for keeping these treasures alive and within everyone's  
-    reach. You have given the world an endless library, and I am deeply  
-    grateful.
-    
-    With sincere appreciation,  
-    mrsp20
+You can help us express our appreciation for the work that UNC ISO does. Send them a “Thank You” with a nice holiday card. The old-fashioned way, with a postage stamp\! The address is: 
 
-## New Releases at Gutenberg.org \- October 2026 
+    ITS Information Security Office, UNC-Chapel Hill  
+    440 West Franklin Street, CB 1150  
+    Chapel Hill, NC 27599-3420
 
-In the last month PGLAF added another 191 new public domain eBooks to the PG catalog. Of these 136  were produced by PGDP.  Thank you to all the volunteers who have helped to make these new titles freely available to the world.  
+Our social media and helpdesk teams are also deserving of thanks - they did their best to keep you informed and aware of alternatives during the shutdown. 
+
+To all the volunteers, readers and users who expressed their thanks and anxieties during the shutdown, your words and patience are so appreciated!
+
+* Support Project Gutenberg: [https\://www.gutenberg.org/donate/](https://www.gutenberg.org/donate/)
+
+### Status
+
+* The main website came back up on December 4\.  
+* It will probably be 2-3 weeks before our production toolchain will be fully operational, we hope to start emptying the backlog by the end of this week.  
+* Yes, we’re using AI tools to secure our rebuilt tools against AI  
+* The bots came back and started overwhelming the site on December 6, resulting in 504 errors for many users.  
+* Before the shutdown, we were in final testing of Fastly, a content delivery network that will greatly speed up our website. We turned it on, December 7, no more 504s, for now\! Thank you Fastly\!
+
+Fastly: [https://www.fastly.com/](https://www.fastly.com/)
+
+## Project Gutenberg’s book number \#80,000
+
+Just before the shutdown, we reached a milestone: eBook \#80000: John J. Audubon's “The Birds of America”, volume 1\.
+
+After publishing the famous “double-elephant” folio, and the “Ornithological Biography” (also at PG) containing the descriptions, Audubon combined them into a more publicly accessible “royal octavo” edition. Even that cost subscribers \$100 in 1840\.  In today’s purchasing power that would be \$25,000 to \$50,000. It also included 65 new images.
+
+Thanks to the Smithsonian for providing the images to the Internet Archive. Since all the original images were hand colored there is substantial color variation; this copy is exceptional, even compared to a 2016 reprint. It required unusually little touch up, except for some edge discoloration.
+
+
+## New Releases at Gutenberg.org \- November 2026 
+
+In the last month PGLAF added another 107 new public domain eBooks to the PG catalog. Another 15 were added, but were re-posted in December due to our down-time. Of these 55  were produced by PGDP.  Thank you to all the volunteers who have helped to make these new titles freely available to the world.  
 
 The month’s eBooks are listed here (the list was getting too long for the newsletter\!):
 
-[https\://gutenberg.org/newsletter/202610.html](https://gutenberg.org/newsletter/202604.html)
+[https\://www.gutenberg.org/newsletter/202611.html](https://www.gutenberg.org/newsletter/202611.html)
 
 ### A selection of this month’s notable and interesting titles:
 
-* [The fortune-hunters, and other stories](https://www.gutenberg.org/ebooks/79699/) - Violet Jacob
-* [Chambers's Journal of Popular Literature, Science, and Art, index for 1886](https://www.gutenberg.org/ebooks/79705/) - Robert Chambers and William Chambers
-* [The mountain man](https://www.gutenberg.org/ebooks/79704/) - Robert J. Horton
-* [The National Gallery](https://www.gutenberg.org/ebooks/79730/) - Alice Corkran
-* [The house of the Falcon](https://www.gutenberg.org/ebooks/79726/) - Harold Lamb
-* [Samhain, issue 3, October 1903](https://www.gutenberg.org/ebooks/79770/) - W. B. Yeats
-* [Secret societies and the French revolution](https://www.gutenberg.org/ebooks/79771/) - Una Pope-Hennessy
-* [Radiotechnik](https://www.gutenberg.org/ebooks/79778/) - Hanns Günther
-* [Lord of Samarcand](https://www.gutenberg.org/ebooks/79801/) - Robert E. Howard
-* [Climate, considered especially in relation to man](https://www.gutenberg.org/ebooks/79803/) - Robert DeCourcy Ward
-* [The Frightened](https://www.gutenberg.org/ebooks/79808/) - Michael Avallone
-* [Thirty years of lynching in the United States, 1889-1918](https://www.gutenberg.org/ebooks/79816/) - National Association for the Advancement of Colored People
-* [A deputy was king](https://www.gutenberg.org/ebooks/79832/) - G. B. Stern
-* [Claude Monet](https://www.gutenberg.org/ebooks/79839/) - Gustave Geffroy
-* [Young people abroad](https://www.gutenberg.org/ebooks/79840/) - Pansy
-* [The temple](https://www.gutenberg.org/ebooks/79842/) - H. P. Lovecraft
-* [Textiles; a handbook for the student and the consumer](https://www.gutenberg.org/ebooks/79838/) - Mary Schenck Woolman and Ellen Beers McGowan
-* [You can't print that!](https://www.gutenberg.org/ebooks/79845/) - George Seldes
-* [The written leaves](https://www.gutenberg.org/ebooks/79846/) - Belle Belleville
-* [Fencing foil class work illustrated](https://www.gutenberg.org/ebooks/79878/) - Ricardo Enrique Manrique
-* [Seven pillars of wisdom](https://www.gutenberg.org/ebooks/79877/) - T. E. Lawrence
-* [Gallipoli memories](https://www.gutenberg.org/ebooks/79882/) - Compton Mackenzie
+* [Il Pentamerone; ossia, La fiaba delle fiabe, vol. 1/2](https://www.gutenberg.org/ebooks/79919/) - Giambattista Basile
+* [Narratives of the rites and laws of the Yncas](https://www.gutenberg.org/ebooks/79927/) - Francisco de Avila et al.
+* [A history of Japanese colour-prints](https://www.gutenberg.org/ebooks/79936/) - Woldemar von Seidlitz
+* [The complete poetical works of Geoffrey Chaucer, now first put into modern English](https://www.gutenberg.org/ebooks/79952/) - Geoffrey Chaucer
+* [First lessons in Geometry](https://www.gutenberg.org/ebooks/79951/) - Thomas Hill
+* [The poems of Ossian](https://www.gutenberg.org/ebooks/79976/) - James Macpherson et al.
+
+(this list omits books posted in November, but which have been re-posted in December due to our down-time.)
 
 ## Links
 
-* Support Project Gutenberg: [https\://gutenberg.org/donate/](https://gutenberg.org/donate/)  
-* Distributed Proofreaders: [https\://pgdp.net](https://pgdp.net)  
-* Registered, operational mirrors: [https\://gutenberg.org/MIRRORS.ALL](https://gutenberg.org/MIRRORS.ALL)
+* Support Project Gutenberg: [https\://www.gutenberg.org/donate/](https://www.gutenberg.org/donate/)  
+* Distributed Proofreaders: [https\://www.pgdp.net](https://www.pgdp.net)  
+* Registered, operational mirrors: [https\://www.gutenberg.org/MIRRORS.ALL](https://www.gutenberg.org/MIRRORS.ALL)
 
 ## Social Media
 
@@ -147,12 +126,14 @@ The month’s eBooks are listed here (the list was getting too long for the news
 * Mastodon: [https\://mastodon.social/@gutenberg\_org](https://mastodon.social/@gutenberg_org)    
 * New eBooks: [https\://mastodon.social/@gutenberg\_new](https://mastodon.social/@gutenberg_new)
 
-* Bluesky: [https\://bsky.app/profile/gutenberg.org](https://bsky.app/profile/gutenberg.org)\>    
+* Bluesky: [https\://bsky.app/profile/www.gutenberg.org](https://bsky.app/profile/www.gutenberg.org)    
 * New eBooks: [https\://bsky.app/profile/new.gutenberg.org](https://bsky.app/profile/new.gutenberg.org)  
     
 * Reddit: [https\://reddit.com/r/projectgutenberg](https://reddit.com/r/projectgutenberg)  
 * LinkedIn: [https\://www\.linkedin.com/company/60825610/](https://www.linkedin.com/company/60825610/admin/dashboard/) (new\!)
 
+
+  
 If you use social media you are invited to respond with upvotes, comments or questions. Your shares and reposts help spread awareness of Project Gutenberg’s library.
 
 ## Newsletter Subscription
