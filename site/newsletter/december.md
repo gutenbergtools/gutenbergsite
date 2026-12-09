@@ -32,21 +32,21 @@ Report from Eric Hellman, Executive Director
 
 Over 15 years ago, a Project Gutenberg developer wrote a PHP web service to allow submitters of ebooks to upload HTML files and have a Python program called Epubmaker convert them to EPUBs. We can’t know if it did this in the context of a correctly configured webserver. At some point it became “Online Ebookmaker”, moved to newer servers, and was sporadically improved. The bottom line is that for many years this program has had a bonehead weakness: it allowed untrusted users to upload content into an unsecured area of the web server that we run ourselves.
 
-Long story short, the weakness was discovered by a malicious entity, and a PHP file search program was uploaded to the server on November 14th. Soon, the attacker had found unsecured credentials belonging to our late CEO. At this point it should be mentioned that our main [gutenberg.org](http://gutenberg.org) site is hosted by iBiblio, a wonderful service that’s part of the University of North Carolina, while the hacked server was one we run ourselves in San Diego. 
+Long story short, the weakness was discovered by a malicious entity, and a PHP file search program was uploaded to the server on November 14th. Soon, the attacker had found unsecured credentials belonging to our late CEO. At this point it should be mentioned that our main [gutenberg.org](http://www.gutenberg.org) site is hosted by iBiblio, a wonderful service that’s part of the University of North Carolina, while the hacked server was one we run ourselves in San Diego. 
 
 Starting at 6AM ET on Sunday, November 15, the hacker used the stolen credentials to log into our catalog editing tool and add links to a porn site to the landing pages of 590 of our most popular books. These were noticed and reported by a volunteer staffer a little after 9AM ET November 15\. The PG technical staff was on the case, and by noon we had turned the site off. But because we don’t have “root” access to the iBiblio servers, we were unable to  invalidate our late CEO’s credentials there until one of our iBiblio partners did a Sunday evening check in.
 
-When an intruder has access to a machine, you can’t just clean up the mess, you have to start from a known state. All our production tools on the server in San Diego that was hacked will need to be rebuilt; this will take some time. The source files for our books in North Carolina were untouched and multiply backed up. The HTML files that make up the website that you see at [gutenberg.org](http://Gutenberg.org) were regenerated from our repositories. We were ready to restart the server with a backup of our database two weeks ago. So why did it take so long?
+When an intruder has access to a machine, you can’t just clean up the mess, you have to start from a known state. All our production tools on the server in San Diego that was hacked will need to be rebuilt; this will take some time. The source files for our books in North Carolina were untouched and multiply backed up. The HTML files that make up the website that you see at [gutenberg.org](http://www.gutenberg.org) were regenerated from our repositories. We were ready to restart the server with a backup of our database two weeks ago. So why did it take so long?
 
 ### Free eBooks and Money
 
-Among its longtime peers \- Internet Archive, Wikipedia, ArXiv \– Project Gutenberg is a relative pauper. There’s not a lot of money in Free eBooks. We depend heavily on support from our readers. Our *total* expense budget for the 2026-2027 fiscal year is \$209,000. Archive of Our Own (AO3), which is similar to Project Gutenberg in many ways, spends almost 5 times that in a year\!
+Among its longtime peers – Internet Archive, Wikipedia, ArXiv – Project Gutenberg is a relative pauper. There’s not a lot of money in Free eBooks. We depend heavily on support from our readers. Our *total* expense budget for the 2026-2027 fiscal year is \$209,000. Archive of Our Own (AO3), which is similar to Project Gutenberg in many ways, spends almost 5 times that in a year\!
 
 Project Gutenberg could not function without its volunteers and the crucial hosting support from iBiblio, a wonderful service whose home is the University of North Carolina. PG’s fiscal efficiency has been a great strength and a source of its longevity. But its collection and popularity have outgrown the capacity of an all-volunteer staff. We currently deliver an average of 4 million eBook files *every day*, about ten times the volume just 2 years ago\!
 
 Compare this to the commercial eBook world. WordsRated, a publishing industry analyst, has estimated that in 2021, 191 million eBooks were sold. Project Gutenberg’s current download rate is about 1.5 billion per year. This doesn’t count books that are delivered by our mirrors, or by the countless number of sites that redistribute our books. It *does* count the books that get scraped by AI bots.
 
-AI has been a major source of stress for us. We estimate that 90% of our traffic is from stupid AI scraping bots. (They would not be a problem if they used our one-click tarball of our entire text collection\!) Dealing with the flood of traffic has consumed much of our development bandwidth and distracted us from the job of securing our very obscure backend services. You’re probably aware of how AI’s are discovering vulnerabilities in widely used tools, but they’ve also made it easy for unskilled hackers to find easy but obscure targets for their felonies \– that’s what led to our November shutdown.
+AI has been a major source of stress for us. We estimate that 90% of our traffic is from stupid AI scraping bots. (They would not be a problem if they used our one-click tarball of our entire text collection\!) Dealing with the flood of traffic has consumed much of our development bandwidth and distracted us from the job of securing our very obscure backend services. You’re probably aware of how AI’s are discovering vulnerabilities in widely used tools, but they’ve also made it easy for unskilled hackers to find easy but obscure targets for their felonies – that’s what led to our November shutdown.
 
 To put the site and its supporting services back in action has been a full-time effort for our team. Leading the effort is Casey Peel, who, as a 20-year volunteer, upgraded much of the code and infrastructure at Distributed Proofreaders, the organization that produces more than half of our new books. Earlier this year he decided to quit his day job to do consulting, and we were fortunate to be his first consulting client. Robert Tonsing, a long-time key volunteer, stepped up to work part-time as part of the development team. Zach Rosario, who joined us as an intern after graduation, has stayed as a full-time employee to help with the rebuild. 
 
@@ -54,7 +54,7 @@ This effort was not something we budgeted for. In November we spent \$23,000, mo
 
 Words Rated: [wordsrated.com/ebooks-sales-statistics/](https://wordsrated.com/ebooks-sales-statistics/)
 
-Legacy Donations: [gutenberg.org/legacy.html](https://gutenberg.org/legacy.html)
+Legacy Donations: [gutenberg.org/legacy.html](https://www.gutenberg.org/donate/legacy.html)
 
 ### Help Project Gutenberg Survive\!
 
@@ -72,7 +72,7 @@ Our social media and helpdesk teams are also deserving of thanks - they did thei
 
 To all the volunteers, readers and users who expressed their thanks and anxieties during the shutdown, your words and patience are so appreciated!
 
-* Support Project Gutenberg: [https\://gutenberg.org/donate/](https://gutenberg.org/donate/)
+* Support Project Gutenberg: [https\://www.gutenberg.org/donate/](https://www.gutenberg.org/donate/)
 
 ### Status
 
@@ -99,7 +99,7 @@ In the last month PGLAF added another 107 new public domain eBooks to the PG cat
 
 The month’s eBooks are listed here (the list was getting too long for the newsletter\!):
 
-[https\://gutenberg.org/newsletter/202611.html](https://gutenberg.org/newsletter/202611.html)
+[https\://www.gutenberg.org/newsletter/202611.html](https://www.gutenberg.org/newsletter/202611.html)
 
 ### A selection of this month’s notable and interesting titles:
 
@@ -114,9 +114,9 @@ The month’s eBooks are listed here (the list was getting too long for the news
 
 ## Links
 
-* Support Project Gutenberg: [https\://gutenberg.org/donate/](https://gutenberg.org/donate/)  
-* Distributed Proofreaders: [https\://pgdp.net](https://pgdp.net)  
-* Registered, operational mirrors: [https\://gutenberg.org/MIRRORS.ALL](https://gutenberg.org/MIRRORS.ALL)
+* Support Project Gutenberg: [https\://www.gutenberg.org/donate/](https://www.gutenberg.org/donate/)  
+* Distributed Proofreaders: [https\://www.pgdp.net](https://www.pgdp.net)  
+* Registered, operational mirrors: [https\://www.gutenberg.org/MIRRORS.ALL](https://www.gutenberg.org/MIRRORS.ALL)
 
 ## Social Media
 
@@ -126,7 +126,7 @@ The month’s eBooks are listed here (the list was getting too long for the news
 * Mastodon: [https\://mastodon.social/@gutenberg\_org](https://mastodon.social/@gutenberg_org)    
 * New eBooks: [https\://mastodon.social/@gutenberg\_new](https://mastodon.social/@gutenberg_new)
 
-* Bluesky: [https\://bsky.app/profile/gutenberg.org](https://bsky.app/profile/gutenberg.org)\>    
+* Bluesky: [https\://bsky.app/profile/www.gutenberg.org](https://bsky.app/profile/www.gutenberg.org)\>    
 * New eBooks: [https\://bsky.app/profile/new.gutenberg.org](https://bsky.app/profile/new.gutenberg.org)  
     
 * Reddit: [https\://reddit.com/r/projectgutenberg](https://reddit.com/r/projectgutenberg)  
