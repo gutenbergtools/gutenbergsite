@@ -1,7 +1,7 @@
 ---
 layout: default
 title: December Newsletter | Project Gutenberg
-permalink: /newsletter/december.html
+permalink: /newsletter/index.html
 ---
 
 # – Project Gutenberg News – December 2026 –
