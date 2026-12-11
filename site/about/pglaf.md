@@ -29,7 +29,7 @@ PGLAF has been granted tax exempt status by the IRS under section 501(c)(3) of t
 
 ## Board of Directors
 
-There are currently six board members:
+There are currently seven board members:
 
 * Douglas Bowman, Illinois
 * Maitri Erwin, (Treasurer) Texas

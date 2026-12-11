@@ -7,12 +7,11 @@ permalink: /
 <div class="homepage homepage__body">
 
 <section class="pgx-hero">
-  <h1 id="slogan">Project Gutenberg is a library of <!--{% include ebook_count %}--> free eBooks</h1>
+  <h1 id="slogan">Project Gutenberg is a library of {% include ebook_count %} free eBooks</h1>
 
   <p id="sub-slogan"><strong>WE'RE BAAAACK!!!!</strong> Thank you everyone for your patience; the delay in turning the site back on has been very frustrating for us. We'll have details in our next <a href="/newsletter/">Newsletter</a>.</p>
 </section>
 
-<!-- Latest Books 
 <div class="library">
   <div class="box_shadow">
     <div class="pgx-shelf-head">
@@ -26,7 +25,6 @@ permalink: /
     </div>
   </div>
 </div>
--->
 
 {% include category_grid.html %}
 
