@@ -54,17 +54,128 @@ permalink: /ebooks/index.html
 
 <!-- The Three Tabs and their Content -->
 <div class="menu-and-content">
-  <input type="radio" name="ebook-tabs" id="tab-advanced" class="tab-input" checked>
+  <input type="radio" name="ebook-tabs" id="tab-quick" class="tab-input" checked>
+  <input type="radio" name="ebook-tabs" id="tab-advanced" class="tab-input">
   <input type="radio" name="ebook-tabs" id="tab-fulltext" class="tab-input">
   <input type="radio" name="ebook-tabs" id="tab-categories" class="tab-input">
 
   <div class="tabs-container">
+    <label for="tab-quick">Quick Search</label>
     <label for="tab-advanced">Advanced Search</label>
     <label for="tab-fulltext">Full Text Search</label>
     <label for="tab-categories">Languages & Catalogs</label>
   </div>
 
-  <!-- Tab 1 - Advanced Search -->
+  <!-- Tab 1 - Quick Search -->
+  <div id="quick-search" class="tabcontent">
+    <div class="quick-search">
+      <h2>Quick Search</h2>
+      <p>Enter your search terms separated by spaces, then press &lt;Enter&gt;.
+      Avoid punctuation except as indicated below:</p>
+
+      <table class="helpbox">
+        <tr>
+          <th>Suffixes</th>
+          <th>.</th>
+          <td>exact match</td>
+        </tr>
+        <tr>
+          <th rowspan="7">Prefixes</th>
+          <th>a.</th>
+          <td>author</td>
+        </tr>
+        <tr>
+          <th>t.</th>
+          <td>title</td>
+        </tr>
+        <tr>
+          <th>s.</th>
+          <td>subject</td>
+        </tr>
+        <tr>
+          <th>l.</th>
+          <td>language</td>
+        </tr>
+        <tr>
+          <th>#</th>
+          <td>eBook no.</td>
+        </tr>
+        <tr>
+          <th>n.</th>
+          <td>eBook no.</td>
+        </tr>
+        <tr>
+          <th>cat.</th>
+          <td>category</td>
+        </tr>
+        <tr>
+          <th rowspan="3" style="width: 8em">
+            Operators
+            <small>Always put spaces around these.</small>
+          </th>
+          <th>|</th>
+          <td>or</td>
+        </tr>
+        <tr>
+          <th>!</th>
+          <td>not</td>
+        </tr>
+        <tr>
+          <th>( )</th>
+          <td>grouping</td>
+        </tr>
+      </table>
+
+      <table class="helpbox">
+        <tr>
+          <th>this query</th>
+          <th>finds</th>
+        </tr>
+        <tr>
+          <td>shakespeare hamlet</td>
+          <td>"Hamlet" by Shakespeare</td>
+        </tr>
+        <tr>
+          <td>qui.</td>
+          <td>"qui", not "Quixote"</td>
+        </tr>
+        <tr>
+          <td>love stories</td>
+          <td>love stories</td>
+        </tr>
+        <tr>
+          <td>a.shakespeare</td>
+          <td>by Shakespeare</td>
+        </tr>
+        <tr>
+          <td>s.shakespeare</td>
+          <td>about Shakespeare</td>
+        </tr>
+        <tr>
+          <td>#74</td>
+          <td>eBook no. 74</td>
+        </tr>
+        <tr>
+          <td>juvenile l.german</td>
+          <td>juvenile lit in German</td>
+        </tr>
+        <tr>
+          <td>verne ( l.fr | l.it )</td>
+          <td>by Verne in French or Italian</td>
+        </tr>
+        <tr>
+          <td>love stories ! austen</td>
+          <td>love stories not by Austen</td>
+        </tr>
+        <tr>
+          <td>jane austen cat.audio</td>
+          <td>audio books by Jane Austen</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Tab 2 - Advanced Search -->
   <div id="advanced-search" class="tabcontent">
     <!-- Modal Trigger and Modal -->
     <input type="checkbox" id="info-toggle" aria-labelledby="more-info-button close-info-button" class="info-checkbox">
@@ -557,7 +668,7 @@ permalink: /ebooks/index.html
     </div>
   </div>
 
-  <!-- Tab 2 - Full Text Search -->
+  <!-- Tab 3 - Full Text Search -->
   <div id="full-text-search" class="tabcontent">
     <div class="full-text-search">
       <h2>Full Text Search</h2>
@@ -581,7 +692,7 @@ permalink: /ebooks/index.html
     </div>
   </div>
 
-<!-- Tab 3 - Catalogs and Languages -->
+<!-- Tab 4 - Catalogs and Languages -->
 <div id="card-catalog" class="tabcontent">
 <div class="pgdbnavbar" style="text-align: center">
 <h2>Languages</h2>

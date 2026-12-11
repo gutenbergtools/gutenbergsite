@@ -120,6 +120,7 @@
 }
 
 /* Style active label based on the sibling radio's state */
+#tab-quick:checked ~ .tabs-container label[for="tab-quick"],
 #tab-advanced:checked ~ .tabs-container label[for="tab-advanced"],
 #tab-fulltext:checked ~ .tabs-container label[for="tab-fulltext"],
 #tab-categories:checked ~ .tabs-container label[for="tab-categories"] {
@@ -265,6 +266,17 @@
   .page .tabs-container label {
       font-size: 16px; /* Smaller font size */
       padding: 10px 8px; /* Reduced padding */
+  }
+}
+
+/* Show the four tabs as a 2x2 grid so labels don't get cut off */
+@media screen and (max-width: 480px) {
+  .page .tabs-container {
+    flex-wrap: wrap;
+  }
+  .page .tabs-container label {
+    flex-basis: 50%;
+    box-sizing: border-box;
   }
 }
 
@@ -499,10 +511,16 @@
 }
 
 /* Show content when corresponding sibling radio is checked */
+#tab-quick:checked ~ #quick-search,
 #tab-advanced:checked ~ #advanced-search,
 #tab-fulltext:checked ~ #full-text-search,
 #tab-categories:checked ~ #card-catalog {
   display: block;
+}
+
+/* Center the quick search help tables */
+.quick-search {
+  text-align: center;
 }
 
 
@@ -519,6 +537,7 @@ border: 1px solid #ccc;
 top: 14px;
 }
 
+.page #quick-search,
 .page #advanced-search,
 .page #full-text-search,
 .page #card-catalog {
@@ -528,6 +547,7 @@ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 @media (max-width: 768px) {
+.page #quick-search,
 .page #advanced-search,
 .page #full-text-search,
 .page #card-catalog {

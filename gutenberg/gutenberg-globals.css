@@ -1995,6 +1995,17 @@ test_index for latest covers from gutenberg1*/
   }
 }
 
+/* Show the four tabs as a 2x2 grid so labels don't get cut off */
+@media screen and (max-width: 480px) {
+  .page .tabs-container {
+    flex-wrap: wrap;
+  }
+  .page .tabs-container label {
+    flex-basis: 50%;
+    box-sizing: border-box;
+  }
+}
+
 /* Further reduce tab button font size on extremely small screens */
 @media screen and (max-width: 310px) {
   .page .tabs-container label {
@@ -2220,6 +2231,7 @@ test_index for latest covers from gutenberg1*/
   }
 }
 
+.page #quick-search,
 .page #advanced-search,
 .page #full-text-search,
 .page #card-catalog {
@@ -2229,6 +2241,7 @@ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 @media (max-width: 768px) {
+.page #quick-search,
 .page #advanced-search,
 .page #full-text-search,
 .page #card-catalog {
@@ -3452,6 +3465,7 @@ h1 .icon {
 /* SEARCH OPTION IDS */
 
 /* Style active label based on the sibling radio's state */
+#tab-quick:checked ~ .tabs-container label[for="tab-quick"],
 #tab-advanced:checked ~ .tabs-container label[for="tab-advanced"],
 #tab-fulltext:checked ~ .tabs-container label[for="tab-fulltext"],
 #tab-categories:checked ~ .tabs-container label[for="tab-categories"] {
@@ -3459,10 +3473,16 @@ h1 .icon {
 }
 
 /* Show content when corresponding sibling radio is checked */
+#tab-quick:checked ~ #quick-search,
 #tab-advanced:checked ~ #advanced-search,
 #tab-fulltext:checked ~ #full-text-search,
 #tab-categories:checked ~ #card-catalog {
   display: block;
+}
+
+/* Center the quick search help tables */
+.quick-search {
+  text-align: center;
 }
 
 
