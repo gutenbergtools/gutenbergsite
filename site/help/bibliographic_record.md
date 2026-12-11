@@ -129,8 +129,8 @@ Alternate title
 Note
 : Notes added by the cataloger team. Notes give additional information to the reader.
 
-Reading level:
-: A numerical estimate of how easy or hard the book is to read. We use the Flesch-Kincaid method, which looks at things like sentence length and the number of syllables in words. Here is a Wikipedia article about this method: [en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests](https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests).
+Reading level
+: A numerical estimate of how easy or hard the book is to read. We use the Flesch reading ease test, which looks at sentence length and the number of syllables in words. See [Reading Ease Scores](/help/reading_ease.html) for what the score means and its limits.
 
 Original publication
 : Publication information from the print source(s) we used for digitization, when known. Project Gutenberg does not seek to exactly match print sources, and might use multiple sources for any given eBook. If knowing the exact provenance of an eBook is important to you, you might need to do your own comparison of the Project Gutenberg eBook to known print sources to identify what is different. You may also be able to get in touch with the producers of the eBook via information in the Credit line.
