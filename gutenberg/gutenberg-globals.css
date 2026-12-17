@@ -4375,7 +4375,7 @@ body.bibrec_page {
 .bibrec_page .other-format-size,
 .bibrec_page .featured-format-size {
   font-size: 0.90625em;
-  color: #888;
+  color: #666;
 }
 
 .bibrec_page .other-format-actions a {
