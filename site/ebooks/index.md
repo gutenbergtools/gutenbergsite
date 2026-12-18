@@ -60,7 +60,7 @@ permalink: /ebooks/index.html
 
   <div class="tabs-container">
     <label for="tab-advanced">Advanced Search</label>
-    <label for="tab-fulltext">Full Text Search</label>
+    <label for="tab-fulltext">More Ways to Search</label>
     <label for="tab-categories">Languages & Catalogs</label>
   </div>
 
@@ -557,10 +557,15 @@ permalink: /ebooks/index.html
     </div>
   </div>
 
-  <!-- Tab 2 - Full Text Search -->
+  <!-- Tab 2 - More Ways to Search -->
   <div id="full-text-search" class="tabcontent">
     <div class="full-text-search">
-      <h2>Full Text Search</h2>
+      <h2>More Ways to Search</h2>
+      <h3>Quick Search Tips</h3>
+      <p>The search bar at the top of every page has shortcuts like
+      <code>a.</code> for author and <code>l.</code> for language.
+      <a href="/help/quick_search.html">See all Quick Search options</a>.</p>
+      <h3>Full Text Search</h3>
       <p> Use search engines to search through all Gutenberg pages. </p>
       <form method="get" id="duck" action="https://duckduckgo.com/">
         <img src="/pics/duck.png" style="vertical-align:middle;" alt="DuckDuckGo logo">
