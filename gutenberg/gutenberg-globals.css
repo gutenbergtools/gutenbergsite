@@ -1177,10 +1177,34 @@ test_index for latest covers from gutenberg1*/
   text-align: center;
 }
 
+/* "?" link to the quick search help page */
+.search-help {
+  flex-shrink: 0;
+  align-self: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #427E94;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.search-help:hover,
+.search-help:focus {
+  background-color: #427E94;
+  color: #fff;
+}
+
 @media (max-width: 500px) {
 
   .search-input,
-  .search-button {
+  .search-button,
+  .search-help {
     display: none;
   }
 }
@@ -3381,6 +3405,10 @@ h1 .icon {
   #search-toggle:checked ~ .top-header .search-form .search-input,
   #search-toggle:checked ~ .top-header .search-form .search-button {
     display: block; /* Show input and button */
+  }
+
+  #search-toggle:checked ~ .top-header .search-form .search-help {
+    display: block; /* Show help link */
   }
 
   #search-toggle:checked ~ .top-header .search-form .search-input {
