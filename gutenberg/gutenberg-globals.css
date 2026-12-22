@@ -2238,6 +2238,10 @@ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   margin-top: 30px;
 }
 
+.advanced-search-bottom-link div + div {
+  margin-top: 8px;
+}
+
 /* results table */
 .pgdbfiles hd, .pgdbfiles td {
   padding: 5px;
