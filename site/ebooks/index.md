@@ -60,8 +60,8 @@ permalink: /ebooks/index.html
 
   <div class="tabs-container">
     <label for="tab-advanced">Advanced Search</label>
-    <label for="tab-fulltext">Full Text Search</label>
     <label for="tab-categories">Languages & Catalogs</label>
+    <label for="tab-fulltext">Full Text Search</label>
   </div>
 
   <!-- Tab 1 - Advanced Search -->
