@@ -551,6 +551,9 @@ permalink: /ebooks/index.html
       
       <div class="advanced-search-bottom-link">
         <div>
+          You can also use <a href="/help/quick_search.html">Quick Search shortcuts</a> in the search bar.
+        </div>
+        <div>
           <a href="/help/bibliographic_record.html">Download Formats and Bibliographic Record</a>
         </div>
       </div>
