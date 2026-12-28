@@ -162,8 +162,7 @@ copyrighted items that were donated by contemporary authors. By the
 early 2000s, it was clear that Project Gutenberg was not as
 well-suited for those different content types as for public domain
 literature. There are now many other outlets for these other types of
-works, including a self-publishing portal for contemporary authors
-that is operated by a Project Gutenberg affiliate.
+works.
 
 Project Gutenberg will not remove or deprecate these previous
 items. They were all donated and accepted with the best of intentions,

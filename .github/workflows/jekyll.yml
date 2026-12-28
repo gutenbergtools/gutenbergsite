@@ -22,6 +22,7 @@ jobs:
           cp "./_includes/latest_covers_test.html" "./_includes/latest_covers.html"
           cp "./_includes/latest_covers_test.html" "./_includes/popular_covers.html"
           cp "./_includes/latest_covers_test.html" "./_includes/random_covers.html"
+          cp "./_includes/ebook_count_test" "./_includes/ebook_count"
 
       - name: Install Jekyll
         run: |

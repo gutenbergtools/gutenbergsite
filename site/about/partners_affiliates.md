@@ -15,9 +15,7 @@ Contents
 <li><a href="#sister-projects">Sister Projects</a>
 <ol class="inner_1">
 <li><a href="#project-gutenberg-of-australia">Project Gutenberg of Australia</a></li>
-<li><a href="#project-gutenberg-of-canada">Project Gutenberg of Canada</a></li>
 <li><a href="#projekt-gutenberg-de">Projekt Gutenberg DE</a></li>
-<li><a href="#project-gutenberg-self-publishing-portal">Project Gutenberg Self Publishing Portal</a></li>
 <li><a href="#projekt-runeberg">Projekt Runeberg</a></li>
 <li><a href="#readingrooms">ReadingRoo.ms</a></li>
 </ol>
@@ -46,20 +44,14 @@ Of course, works which are in the public domain in Australia may remain copyrigh
 
 Project Gutenberg of Australia also provides a list all of the Project Gutenberg etexts (from both the US and Australian Collections) which were written by Australians or which relate (although loosely) to Australia, and has an extensive    collection of books by and about the land and sea explorers who opened up the continent to white settlement.
 
-### Project Gutenberg of Canada
-[Project Gutenberg of Canada](https://www.gutenberg.ca) specializes in Canadiana literature in English and French, in the public domain in Canada. [help proofread](https://www.pgdpcanada.net/) through Distributed Proofreaders of Canada.
-
 ### Projekt Gutenberg DE
 [Projekt Gutenberg-DE](https://www.projekt-gutenberg.org/). German literature. This was the second site to ask Michael Hart to use the Project Gutenberg name and concept, for German-language content. Currently run by a for-profit organization (Hille + Partner GbR), PG-DE provides free eBooks via their Web site, as well as selling eBooks on CD or DVD. For more information about PG-DE, read this German [Wikipedia article](https://de.wikipedia.org/wiki/Projekt_Gutenberg-DE). PG-DE runs their own Distributed Proofreaders site for content they distribute, but claims copyright on their work. The content from the central [Distributed Proofreaders](https://www.pgdp.net) does not have such restrictions, and is intended for unlimited redistribution.
-
-### Project Gutenberg Self Publishing Portal
-The Project Gutenberg Self Publishing Portal is available at [self.gutenberg.org](https://self.gutenberg.org). It is provided by the World Library Foundation, and was stared by some of the folks who created Project Gutenberg. It shares our mission of making eBooks free and available to everyone.
 
 ### Projekt Runeberg
 [Project Runeberg](https://runeberg.org). Nordic literature. Historically, this was the first site to ask Michael Hart to use a name similar to Project Gutenberg for a sister project.
 
 ### ReadingRoo.ms
-[ReadingRoo.ms](https://readingroo.ms) emphasizes textual items for unlimited redistribution. This is the home of the [Project Gutenberg PrePrints](https://preprints.readingroo.ms) items not-quite-ready for the main Project Gutenberg collection, available for reading.
+This is the home of the [Project Gutenberg PrePrints](https://preprints.readingroo.ms) items not-quite-ready for the main Project Gutenberg collection, available for reading.
 
 ## Affiliates
 
