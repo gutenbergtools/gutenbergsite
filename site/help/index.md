@@ -45,6 +45,7 @@ Here are pages that give background about Project Gutenberg, including how new i
       </ul><h2>Q</h2><ul>
        <li><a href="/help/quick_search.html">Quick Search help</a>: search shortcuts like author, title and language</li>
       </ul><h2>R</h2><ul>
+       <li><a href="/help/reading_ease.html">Reading ease scores</a></li>
        <li><a href="/policy/robot_access.html">Roboting our site</a> for automated bulk downloads</li>
       </ul><h2>S</h2><ul>
        <li><a href="/help/shakespeare.html">Shakespeare Books</a></li>
