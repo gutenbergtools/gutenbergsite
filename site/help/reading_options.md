@@ -97,7 +97,7 @@ Use a Reading App:
 3. Open the file from the Files app.
 4. Pick a reading app — directly from the prompt, or via the Share button.
 
-EPUB reading apps for iPad/iPhone include Books (mac, iPhone, iPad), Neat Reader and PocketBook Reader.
+EPUB reading apps for iPad/iPhone include Books (mac, iPhone, iPad), Neat Reader, PocketBook Reader and Sutra.
 
 **Kindle app?** It can't open a downloaded EPUB file. Use [Send-to-Kindle](#kindle) instead, and the book will appear in your Kindle app.
 
@@ -116,7 +116,7 @@ Use a Reading App:
 3. Open the file — if there's a download notification, tap it. Or find and tap it in your Files/Downloads app.
 4. Pick your reader app if Android asks.
 
-Free reading apps include ReadEra and Moon+ Reader.
+Free reading apps include ReadEra, Moon+ Reader and Sutra.
 
 **Kindle app?** It can't open a downloaded EPUB file. Use [Send-to-Kindle](#kindle) instead, and the book will appear in your Kindle app.
 
