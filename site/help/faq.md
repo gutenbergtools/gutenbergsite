@@ -108,7 +108,7 @@ This means that you won't find the latest bestsellers or modern computer books h
 
 These books are chosen by our volunteers. Simply, a volunteer decides that a certain book should be in the library, obtains the book and does the work necessary to turn it into an eBook. Most of our new eBooks now come from [Distributed Proofreaders](https://www.pgdp.net). Historically, we had many "solo" eBook producers, but this is less frequently seen these days.
 
-Two websites have a description of the copyright process, and the various checks and requirements for uploading a new eBook that has been given a copyright clearance. For copyright, see [copy.pglaf.org](https://copy.pglaf.org). For uploads and compliance checks, see [upload.pglaf.org](https://upload.pglaf.org).
+Two websites have a description of the copyright process, and the various checks and requirements for uploading a new eBook that has been given a copyright clearance. For copyright, see [https://tools.pglaf.org/](https://tools.pglaf.org/). For uploads and compliance checks, see [upload.pglaf.org (currently down)](https://upload.pglaf.org).
 
 ### What other things has Project Gutenberg published in the past?
 
