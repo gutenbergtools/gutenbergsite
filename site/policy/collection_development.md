@@ -41,7 +41,7 @@ The basic eligibility criteria are:
 versions of printed books, or similar items such as manuals,
 pamphlets, periodicals, travelogues, theses, journals, or chapbooks.
 - Evidence is submitted via the copyright portal at
-https://copy.pglaf.org to enable Project Gutenberg to confirm the
+https://tools.pglaf.org/ to enable Project Gutenberg to confirm the
 source - that is, the printed item(s) from which the eBook is 
 derived - is in the public domain in the US.
 - The eBook is submitted via the

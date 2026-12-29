@@ -22,7 +22,7 @@ Contents
 </div>
 
 ## What types of eBooks may be submitted to Project Gutenberg?
-Project Gutenberg only accepts works that are in the public domain in the United States. Generally, new submissions to Project Gutenberg are digitized versions of printed books, most of which were published at least 95 years ago (see the Copyright How-To for details). Confirmation of public domain status is via the [copy.pglaf.org](https://copy.pglaf.org) site.
+Project Gutenberg only accepts works that are in the public domain in the United States. Generally, new submissions to Project Gutenberg are digitized versions of printed books, most of which were published at least 95 years ago (see the Copyright How-To for details). Confirmation of public domain status is via the [https://tools.pglaf.org/](https://tools.pglaf.org/) site.
 
 Collection development focuses on literature and other written works that have enduring value for readers. Selections are made by volunteers with diverse interests, and essentially all eligible submissions are welcome. 
 
@@ -33,7 +33,7 @@ Project Gutenberg does not accept copyrighted or other contemporary items, even 
 ## Who should submit an eBook?
 Creating an eBook is a lot of work, and Project Gutenberg's requirements are rather strict. If these steps seem daunting, you might be better off working with [Distributed Proofreaders](https://www.pgdp.net), where every volunteer contributes to a portion of the effort. Distributed Proofreaders has its own [guidelines on submissions](https://www.pgdp.net/wiki/DP_Official_Documentation:General/New_Volunteer_Frequently_Asked_Questions#Why_do_we_pick_the_books_that_we_do.3F), as well as other policy, guidance, and community. 
 
-Being a "solo" producer involves obtaining copyright, then scanning or harvesting to obtain images of a book's pages, then engaging in many hours of proofreading and formatting, and, finally, ensuring the eBook is fully valid HTML, correctly spelled, and otherwise compliant with Project Gutenberg's requirements. The detailed requirements are on the [submission page](https://upload.pglaf.org), which also includes tools for automatically checking compliance. Any new submitter is invited to get in touch before to getting started. Contact the "copyright" or "whitewashers" team &emdash; email addresses are at the bottom of the [copyright](https://copy.pglaf.org) and [upload](https://upload.pglaf.org) sites.
+Being a "solo" producer involves obtaining copyright, then scanning or harvesting to obtain images of a book's pages, then engaging in many hours of proofreading and formatting, and, finally, ensuring the eBook is fully valid HTML, correctly spelled, and otherwise compliant with Project Gutenberg's requirements. The detailed requirements are on the [submission page](https://upload.pglaf.org), which also includes tools for automatically checking compliance. Any new submitter is invited to get in touch before to getting started. Contact the "copyright" or "whitewashers" team &emdash; email addresses are at the bottom of the [copyright](https://tools.pglaf.org/) and [upload](https://upload.pglaf.org) sites.
 
 ## Copyright
 The first step in any eBook submission is to confirm that Project Gutenberg may legally distribute the eBook. Visit our [Copyright How-To](/help/copyright.html) for details. Project Gutenberg will not accept any eBook without confirming copyright status. Generally, this means that a printed book has entered the public domain in the United States, typically because copyright has expired. 

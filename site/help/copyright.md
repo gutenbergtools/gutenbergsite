@@ -60,7 +60,7 @@ Contents
 
 ## Project Gutenberg's Copyright Rules
 We have seven active rules under which an item may be copyright-cleared for inclusion in the Project Gutenberg collection. If you are uncertain about whether a rule applies, or whether more than one rule
-applies, please [submit the item](https://copy.pglaf.org) for our consideration. This is safer and easier than addressing hypothetical questions about potential items.
+applies, please [submit the item](https://tools.pglaf.org/) for our consideration. This is safer and easier than addressing hypothetical questions about potential items.
 
 - [Rule 1. Works First Published Before 95 Years Ago and Before 1978](#rule-1-works-first-published-before-95-years-ago-and-before-1978)
 - [Rule 2. Post-1978 life+70](#rule-2-works-first-created-by-natural-persons-on-or-after-january-1-1978)
@@ -165,7 +165,7 @@ Renewal by someone other than the author may occur for a variety of reasons. Pro
 - Too late for serial parts: If a complete work was reprinted, and the reprint was renewed more than 30 years after the original (28+2), then the renewal does not apply to the original.
 
 #### What to Submit
-Documentation of your research must accompany a Rule 6 clearance request, as submitted at copy.pglaf.org. Include your responses as an additional .txt file with the clearance data.
+Documentation of your research must accompany a Rule 6 clearance request, as submitted at https://tools.pglaf.org/. Include your responses as an additional .txt file with the clearance data.
 
 <pre>Basic Information</pre>
 - The original title, original publication date, and author(s) name. Include a scan of the title page, verso page, and other pages as appropriate from the original publication
@@ -283,6 +283,6 @@ The rules on public speeches, musical performances, and other works not original
 
 ## How to Submit Copyright Clearance Materials for Project Gutenberg eBook
 Visit this page to upload page scans from the title page and verso page for the book you have: 
-- [https://copy.pglaf.org](https://copy.pglaf.org)
+- [https://tools.pglaf.org/](https://tools.pglaf.org/)
 
 The page includes instructions and links to upload, and your submission will get a response within a few days. If you have questions or trouble with the procedures, [Contact Us](/about/contact_information.html)
