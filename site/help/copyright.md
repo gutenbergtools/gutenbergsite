@@ -80,7 +80,7 @@ A "U.S. Work" is a work where (i) one or more of the authors was a national or d
 
 ### Rule 1: Works First Published Before 95 Years Ago and Before 1978
 
-Summary: As of 2026, qualifying Works published in 1930 or earlier do not have copyright restrictions in the U.S.
+Summary: As of 2027, qualifying Works published in 1931 or earlier do not have copyright restrictions in the U.S.
 
 Detail: For Works published prior to January 1, 1978, the maximum term of copyright restriction is 95 years from the date of first publication. This is regardless of whether the Work complied with U.S. requirements for notice, registration and renewal. This is regardless of where the Work was published or the nationality of the authors.
 
@@ -283,6 +283,6 @@ The rules on public speeches, musical performances, and other works not original
 
 ## How to Submit Copyright Clearance Materials for Project Gutenberg eBook
 Visit this page to upload page scans from the title page and verso page for the book you have: 
-- [https://tools.pglaf.org/](https://tools.pglaf.org/)
+- [https://tools.pglaf.org/](https://tools.pglaf.org/) (if you have had a clearance login before, you'll need to reset your password, otherwise email help2027 @ pglaf.org with your preferred username to create a new account)
 
 The page includes instructions and links to upload, and your submission will get a response within a few days. If you have questions or trouble with the procedures, [Contact Us](/about/contact_information.html)
